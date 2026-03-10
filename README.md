@@ -50,7 +50,7 @@
 
 1. 克隆仓库
 ```bash
-git clone https://github.com/你的用户名/PortManager.git
+git clone https://github.com/shuli66/PortManager.git
 cd PortManager
 ```
 
@@ -193,7 +193,7 @@ PortManager/
 如有问题或建议，欢迎通过以下方式联系：
 
 - 提交 [Issue](../../issues)
-- 发送邮件到：[你的邮箱]
+- 发送邮件到：[shulizi0401@gmail.com]
 
 ## 🙏 致谢
 
@@ -206,6 +206,6 @@ PortManager/
 
 **如果这个项目对你有帮助，请给个 ⭐️ Star 支持一下！**
 
-Made with ❤️ by [你的名字]
+Made with ❤️ by shuli66
 
 </div>
